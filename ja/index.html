@@ -34,7 +34,7 @@ img{display:block;max-width:100%}
 .mqi{display:inline-flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;font-family:'Zen Maru Gothic','Noto Sans JP',sans-serif;font-weight:900;font-size:clamp(20px,2vw,28px);letter-spacing:.06em;color:#3B2A1E;line-height:1}
 @keyframes mq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.mq{animation:none}.btn,.shoprow,.plus{transition:none}}
-@media (max-width:720px){.hdr-sns{display:none!important}}@media (max-width:480px){.hdr-pill{display:none}}
+@media (max-width:480px){.hdr-pill{display:none}}
 :focus-visible{outline:3px solid #B8441F;outline-offset:3px}
 h1,h2,h3,h4,dt,strong,.zm{font-family:'Noto Sans JP',sans-serif}
 .shoprow{display:flex;align-items:center;flex-wrap:nowrap;gap:16px;min-height:96px;padding:14px clamp(16px,3vw,40px);background:#F6F1E8;color:#1C1915;text-decoration:none;transition:background-color .2s}.shoprow:hover{background:#F3E2D3;color:#1C1915}
@@ -44,22 +44,22 @@ h1,h2,h3,h4,dt,strong,.zm{font-family:'Noto Sans JP',sans-serif}
 .tabbar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:30;width:min(100% - 24px,640px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) 56px;align-items:stretch;background:#1C1915;border-radius:22px;padding:6px;box-sizing:border-box}
 .tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;color:#FFFDF8;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.02em;border-radius:16px}.tab+.tab{border-left:1px solid #4A433B}.tab:hover{background:#E8663D;color:#1C1915}
 body{word-break:auto-phrase;line-break:strict;overflow-wrap:anywhere}
-.lang{display:flex;align-items:center;gap:2px;flex:none}.lang a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border-radius:999px;font-size:14px;font-weight:700;color:#1C1915;text-decoration:none;white-space:nowrap}.lang a:hover{background:#F3EADB;color:#1C1915}.lang a[aria-current]{background:#1C1915;color:#FFFDF8}@media (max-width:560px){header .lang{display:none}}@media (max-width:760px){.hdr-pill{display:none}}
+.lang{display:flex;align-items:center;gap:2px;flex:none}.lang a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border-radius:999px;font-size:14px;font-weight:700;color:#1C1915;text-decoration:none;white-space:nowrap}.lang a:hover{background:#F3EADB;color:#1C1915}.lang a[aria-current]{background:#1C1915;color:#FFFDF8}@media (max-width:760px){.hdr-pill{display:none}}@media (max-width:720px){.hdr-row{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:'logo logo end' 'lang sns sns';row-gap:4px!important;column-gap:12px!important;padding-bottom:6px!important}.hdr-row>a:first-child{grid-area:logo}.hdr-right{display:contents!important}.hdr-right>.lang{grid-area:lang;justify-self:start}.hdr-right>.hdr-sns{grid-area:sns;justify-self:end;margin-right:-10px}.hdr-right>.hdr-ham,.hdr-right>a:last-child{grid-area:end;justify-self:end}.lang a{font-size:13px;padding:0 8px;min-height:32px}}@media (max-width:560px){.back-t{display:none}}@media (max-width:360px){.logo-t{font-size:16px!important}}
 </style>
 </head>
 <body>
 <div style="width: 100%; overflow-x: clip">
 
 <header style="position: sticky; top: 0; z-index: 20; background: #FFFDF8; border-bottom: 2px solid #1C1915">
-<div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 10px; padding-bottom: 10px">
-<a href="#top" style="text-decoration: none; color: #1C1915; display: flex; align-items: center; gap: 12px; min-width: 0; overflow: hidden"><span class="hd" style="font-size: clamp(20px,2.4vw,26px); white-space: nowrap">COFFEE &amp; FLOWER STORY</span><span class="hdr-pill" style="font-size: 13px; font-weight: 700; background: #1C1915; color: #FFFDF8; border-radius: 999px; padding: 2px 12px; white-space: nowrap">台南会場 2027</span></a>
-<div style="display: flex; align-items: center; gap: 4px; flex: none">
+<div class="w hdr-row" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 10px; padding-bottom: 10px">
+<a href="#top" style="text-decoration: none; color: #1C1915; display: flex; align-items: center; gap: 12px; min-width: 0; overflow: hidden"><span class="hd logo-t" style="font-size: clamp(20px,2.4vw,26px); white-space: nowrap">COFFEE &amp; FLOWER STORY</span><span class="hdr-pill" style="font-size: 13px; font-weight: 700; background: #1C1915; color: #FFFDF8; border-radius: 999px; padding: 2px 12px; white-space: nowrap">台南会場 2027</span></a>
+<div class="hdr-right" style="display: flex; align-items: center; gap: 4px; flex: none">
 <nav class="lang" aria-label="Language"><a href="../index.html" lang="zh-Hant" hreflang="zh-Hant">中文</a><a href="../en/index.html" lang="en" hreflang="en">EN</a><a href="../ja/index.html" lang="ja" hreflang="ja" aria-current="page">日本語</a></nav>
 <span class="hdr-sns" style="display: flex; gap: 4px">
 <a href="https://www.instagram.com/mori_market_taiwan/" aria-label="森之市 Instagram" class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
 <a href="https://www.facebook.com/MoriMarket.Taiwan" aria-label="森之市 Facebook" class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M13.5 20v-6.5h2.2l.3-2.5h-2.5V9.5c0-.7.3-1.2 1.3-1.2H16V6.1a17 17 0 0 0-2-.1c-2 0-3.2 1.2-3.2 3.3V11H8.6v2.5h2.2V20"/></svg></a>
 </span>
-<button type="button" class="ic" id="menu-open" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く" style="margin-left: 4px"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M4 8h22M4 15h22M4 22h22" stroke="#1C1915" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+<button type="button" class="ic hdr-ham" id="menu-open" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く" style="margin-left: 4px"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M4 8h22M4 15h22M4 22h22" stroke="#1C1915" stroke-width="2.6" stroke-linecap="round"/></svg></button>
 </div>
 </div>
 </header>
@@ -80,8 +80,6 @@ body{word-break:auto-phrase;line-break:strict;overflow-wrap:anywhere}
 <li style="border-bottom: 2px solid #1C1915"><a href="#partners" class="mi"><span class="cd" style="font-size: 18px; width: 32px">10</span><span class="hd" style="font-size: 30px; flex: 1 0 auto; white-space: nowrap">Partners</span><span class="zm" style="font-weight: 700; text-align: right; min-width: 0">協力・協賛</span></a></li>
 <li style="border-bottom: 2px solid #1C1915"><a href="#contact" class="mi"><span class="cd" style="font-size: 18px; width: 32px">11</span><span class="hd" style="font-size: 30px; flex: 1 0 auto; white-space: nowrap">Contact</span><span class="zm" style="font-weight: 700; text-align: right; min-width: 0">お問い合わせ</span></a></li>
 </ol>
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn" href="https://www.instagram.com/mori_market_taiwan/">Instagram</a><a class="btn" href="https://www.facebook.com/MoriMarket.Taiwan">Facebook</a></div>
-<nav class="lang lang-menu" style="gap: 8px" aria-label="Language"><a href="../index.html" lang="zh-Hant" hreflang="zh-Hant">中文</a><a href="../en/index.html" lang="en" hreflang="en">EN</a><a href="../ja/index.html" lang="ja" hreflang="ja" aria-current="page">日本語</a></nav>
 </div>
 </div>
 
