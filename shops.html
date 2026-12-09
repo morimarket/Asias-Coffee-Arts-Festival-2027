@@ -11,6 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="kv.png">
 <link rel="icon" href="kv.png">
+<link rel="alternate" hreflang="zh-Hant" href="shops.html">
+<link rel="alternate" hreflang="en" href="en/shops.html">
+<link rel="alternate" hreflang="ja" href="ja/shops.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&amp;family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
 <style>
@@ -42,6 +45,7 @@ h1,h2,h3,h4,dt,strong,.zm{font-family:'Noto Sans TC',sans-serif}
 .tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid #1C1915;border-radius:999px;color:#1C1915;text-decoration:none;font-weight:700;font-size:15px;background:#FFFDF8}.tabs a:hover{background:#1C1915;color:#FFFDF8}
 .brow{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) minmax(0,3fr);gap:8px 24px;align-items:center;padding:18px 4px;border-bottom:1px solid #D9CCB8}
 @media (max-width:640px){.brow{grid-template-columns:1fr}}
+.lang{display:flex;align-items:center;gap:2px;flex:none}.lang a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border-radius:999px;font-size:14px;font-weight:700;color:#1C1915;text-decoration:none;white-space:nowrap}.lang a:hover{background:#F3EADB;color:#1C1915}.lang a[aria-current]{background:#1C1915;color:#FFFDF8}@media (max-width:560px){header .lang{display:none}}@media (max-width:760px){.hdr-pill{display:none}}
 </style>
 </head>
 <body>
@@ -49,7 +53,7 @@ h1,h2,h3,h4,dt,strong,.zm{font-family:'Noto Sans TC',sans-serif}
 <header style="position: sticky; top: 0; z-index: 20; background: #FFFDF8; border-bottom: 2px solid #1C1915">
 <div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 10px; padding-bottom: 10px">
 <a href="index.html" style="text-decoration: none; color: #1C1915; min-width: 0; overflow: hidden"><span class="hd" style="font-size: clamp(20px,2.4vw,26px); white-space: nowrap">COFFEE &amp; FLOWER STORY</span></a>
-<a href="index.html#shop" style="color: #1C1915; font-weight: 700; font-size: 15px; white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px">← 回到首頁</a>
+<div style="display: flex; align-items: center; gap: 12px; flex: none"><nav class="lang" aria-label="Language"><a href="shops.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">中文</a><a href="en/shops.html" lang="en" hreflang="en">EN</a><a href="ja/shops.html" lang="ja" hreflang="ja">日本語</a></nav><a href="index.html#shop" style="color: #1C1915; font-weight: 700; font-size: 15px; white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px">← 回到首頁</a></div>
 </div>
 </header>
 <section id="top" style="padding: clamp(40px,5vw,72px) 0 clamp(28px,3vw,40px)">
