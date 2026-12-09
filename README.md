@@ -1,6 +1,6 @@
 # 2027 珈琲與花物語｜Asia's Coffee & Arts Festival 台南場
 
-森之市 Mori Market 官方網站 V2（消費者・粉絲用）｜中文・English・日本語
+森之市 Mori Market 官方網站 V4（消費者・粉絲用）｜中文・English・日本語
 
 - 活動日期：2027.04.03 – 04.06
 - 會場：大臺南會展中心 ICC TAINAN 東展區
